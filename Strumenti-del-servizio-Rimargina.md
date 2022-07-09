@@ -3,7 +3,9 @@ L’offerta di Rimargina si articola in 4 aree di servizio: INFORMA, CURA, AIUTA
 A queste fanno riferimento per ciascuna area un catalogo di servizi e attività specifiche. 
 
 
-## RIMARGINA CURA
+# [RIMARGINA CURA](https://github.com/magamartella/Rimargina-Annex/raw/main/Rimargina%20Cura%20-%20Strumenti.zip)
+
+
 
 
 
