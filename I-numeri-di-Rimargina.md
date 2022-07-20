@@ -1,0 +1,1 @@
+[Un report sintetico relativo ai dati di progetto](https://github.com/magamartella/Rimargina-Annex/raw/main/RIMARGINA_dati.pdf)
